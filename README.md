@@ -109,6 +109,8 @@ The [full skills page](./docs/skills.md) has the 14-row matrix, every tool badge
 | Hugging Face Agents Course | Hugging Face |
 | Model Context Protocol: Advanced Topics (course) | Anthropic |
 
+I speak English (professional working), Urdu and Hindi (native or bilingual), and elementary Arabic.
+
 My verified badges are on [Credly](https://www.credly.com/users/abdul4rehman215), and the rest are on [LinkedIn](https://linkedin.com/in/abdul4rehman215).
 
 ## 🎯 Away from the keyboard
