@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 988 292" role="img" aria-labelledby="t d">
+<title id="t">Case #6: suspected Windows malware, from alert to closure</title><desc id="d">A simulated attack in Abdul Rehman's AWS lab. Wazuh rule 92213 raises an alert, TheHive holds case 6, Cortex enriches it, three techniques are mapped to MITRE ATT&amp;CK, indicators go to MISP event 2019, and the case closes as a true positive.</desc><style>
+text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#e6edf3} .dim{fill:#9aa7b4} .ok{fill:#3fb950}
+.dot,.ring,.stamp,.runner{animation-duration:14s;animation-iteration-count:infinite;animation-timing-function:ease-out}
+.dot,.stamp{transform-box:fill-box;transform-origin:center}
+.stamp{animation-name:stamp} .runner{animation-name:run;animation-timing-function:linear}
+@keyframes run{0%,3%{transform:translate(0,0);opacity:0}5%{transform:translate(0,0);opacity:1}50%{transform:translate(762px,0);opacity:1}53%,100%{transform:translate(762px,0);opacity:0}}
+@keyframes stamp{0%,54%{opacity:.15;transform:scale(1)}55%{opacity:0;transform:scale(1.3)}58%,96%{opacity:1;transform:scale(1)}100%{opacity:.15;transform:scale(1)}}
+.d0{animation-name:d0} @keyframes d0{0%,4.0%{transform:scale(0)}6.5%{transform:scale(1.35)}8.0%,96%{transform:scale(1)}100%{transform:scale(0)}}
+.r0{animation-name:r0} @keyframes r0{0%,4.0%{stroke-opacity:.35}6.5%,96%{stroke-opacity:1}100%{stroke-opacity:.35}}
+.d1{animation-name:d1} @keyframes d1{0%,15.2%{transform:scale(0)}17.8%{transform:scale(1.35)}19.2%,96%{transform:scale(1)}100%{transform:scale(0)}}
+.r1{animation-name:r1} @keyframes r1{0%,15.2%{stroke-opacity:.35}17.8%,96%{stroke-opacity:1}100%{stroke-opacity:.35}}
+.d2{animation-name:d2} @keyframes d2{0%,26.5%{transform:scale(0)}29.0%{transform:scale(1.35)}30.5%,96%{transform:scale(1)}100%{transform:scale(0)}}
+.r2{animation-name:r2} @keyframes r2{0%,26.5%{stroke-opacity:.35}29.0%,96%{stroke-opacity:1}100%{stroke-opacity:.35}}
+.d3{animation-name:d3} @keyframes d3{0%,37.8%{transform:scale(0)}40.2%{transform:scale(1.35)}41.8%,96%{transform:scale(1)}100%{transform:scale(0)}}
+.r3{animation-name:r3} @keyframes r3{0%,37.8%{stroke-opacity:.35}40.2%,96%{stroke-opacity:1}100%{stroke-opacity:.35}}
+.d4{animation-name:d4} @keyframes d4{0%,49.0%{transform:scale(0)}51.5%{transform:scale(1.35)}53.0%,96%{transform:scale(1)}100%{transform:scale(0)}}
+.r4{animation-name:r4} @keyframes r4{0%,49.0%{stroke-opacity:.35}51.5%,96%{stroke-opacity:1}100%{stroke-opacity:.35}}
+@media (prefers-reduced-motion:reduce){.dot,.ring,.stamp,.runner{animation:none}.runner{opacity:0}}</style>
+<rect x="1" y="1" width="986" height="290" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<text x="24" y="42" font-size="21" font-weight="600">Suspected malware execution via PowerShell and file drop</text>
+<text x="24" y="67" font-size="16" class="dim">A simulated attack in my AWS lab, worked as a real case.</text>
+<line x1="38" y1="110" x2="800" y2="110" stroke="#30363d" stroke-width="3"/>
+<circle class="ring r0" cx="38.0" cy="110" r="11" fill="#0d1117" stroke="#58a6ff" stroke-width="3"/><circle class="dot d0" cx="38.0" cy="110" r="5" fill="#58a6ff"/>
+<text x="26.0" y="152" font-size="20" font-weight="600" style="fill:#58a6ff">Wazuh</text><text x="26.0" y="176" font-size="17">Alert</text>
+<text x="26.0" y="204" font-size="16" class="dim">Rule 92213, level 15</text>
+<text x="26.0" y="227" font-size="16" class="dim">Executable dropped in</text>
+<text x="26.0" y="250" font-size="16" class="dim">a folder malware uses</text>
+<circle class="ring r1" cx="228.5" cy="110" r="11" fill="#0d1117" stroke="#e3b341" stroke-width="3"/><circle class="dot d1" cx="228.5" cy="110" r="5" fill="#e3b341"/>
+<text x="216.5" y="152" font-size="20" font-weight="600" style="fill:#e3b341">TheHive</text><text x="216.5" y="176" font-size="17">Case #6</text>
+<text x="216.5" y="204" font-size="16" class="dim">15 tasks</text>
+<text x="216.5" y="227" font-size="16" class="dim">7 observables</text>
+<circle class="ring r2" cx="419.0" cy="110" r="11" fill="#0d1117" stroke="#56d4c4" stroke-width="3"/><circle class="dot d2" cx="419.0" cy="110" r="5" fill="#56d4c4"/>
+<text x="407.0" y="152" font-size="20" font-weight="600" style="fill:#56d4c4">Cortex</text><text x="407.0" y="176" font-size="17">Enrichment</text>
+<text x="407.0" y="204" font-size="16" class="dim">VirusTotal</text>
+<text x="407.0" y="227" font-size="16" class="dim">AlienVault OTX</text>
+<text x="407.0" y="250" font-size="16" class="dim">MISP lookup</text>
+<circle class="ring r3" cx="609.5" cy="110" r="11" fill="#0d1117" stroke="#ff9b72" stroke-width="3"/><circle class="dot d3" cx="609.5" cy="110" r="5" fill="#ff9b72"/>
+<text x="597.5" y="152" font-size="20" font-weight="600" style="fill:#ff9b72">ATT&amp;CK</text><text x="597.5" y="176" font-size="17">Mapping</text>
+<text x="597.5" y="204" font-size="16" class="dim">T1059.001 PowerShell</text>
+<text x="597.5" y="227" font-size="16" class="dim">T1105 Tool transfer</text>
+<text x="597.5" y="250" font-size="16" class="dim">T1112 Registry</text>
+<circle class="ring r4" cx="800.0" cy="110" r="11" fill="#0d1117" stroke="#bc8cff" stroke-width="3"/><circle class="dot d4" cx="800.0" cy="110" r="5" fill="#bc8cff"/>
+<text x="788.0" y="152" font-size="20" font-weight="600" style="fill:#bc8cff">MISP</text><text x="788.0" y="176" font-size="17">Shared</text>
+<text x="788.0" y="204" font-size="16" class="dim">Event 2019</text>
+<text x="788.0" y="227" font-size="16" class="dim">Indicators exported</text>
+<text x="788.0" y="250" font-size="16" class="dim">from the case</text>
+<circle class="runner" cx="38" cy="110" r="7" fill="#fff"/>
+<g class="stamp"><rect x="752" y="20" width="212" height="54" rx="6" fill="none" stroke="#3fb950" stroke-width="3"/><text x="858" y="43" font-size="17" font-weight="700" text-anchor="middle" class="ok">TRUE POSITIVE</text><text x="858" y="63" font-size="15" text-anchor="middle" class="ok">Case closed</text></g></svg>
