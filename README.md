@@ -87,6 +87,7 @@ I'm also endlessly curious about AI, and part-time co-founder and CTO at Bayt Al
 | 🧱 Web security | [NGINX with ModSecurity](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/11-nginx-wazuh-modsecurity-waf) and [anomaly detection](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/04-behavior-based-http-anomaly-detection) | SQL injection and XSS blocked, unusual 404 spikes flagged |
 | ⚙️ Automation | [Secure self-hosted n8n](https://github.com/abdul4rehman215/secure-self-hosted-n8n-on-aws) | n8n on AWS behind Nginx, ModSecurity and trusted HTTPS |
 | 💬 AI for business | [BazaarSync](https://github.com/abdul4rehman215/Bazaarsync-Whatsapp-Workflow) | A shopkeeper's WhatsApp message becomes a sales record |
+| 📚 AI product | [TextToTest](https://abdul4rehman215.github.io/texttotest/) | A book goes in, a quiz app comes out, and every answer is checked first. Try 30 SOC questions |
 | 🤖 AI agents | [Agents that ask before they act](https://github.com/abdul4rehman215/Kaggle-AI-Agents-Vibe-Coding-Portfolio) | An expense agent with Google ADK that sends risky requests to a person. A prompt injection never reaches the model |
 | 💻 Offline AI | [Portable AI workstation](https://github.com/abdul4rehman215/portable-offline-ai-workstation) | A private language model running from a removable drive |
 
