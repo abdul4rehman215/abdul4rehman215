@@ -18,7 +18,24 @@
   </picture>
 </a>
 
-## 🚀 Start with these three
+## 🌙 Take a night shift
+
+<table>
+<tr>
+<td width="45%" valign="top">
+<a href="https://abdul4rehman215.github.io/3am/"><img src="./assets/3am.png" alt="Start of the 3 a.m. page: It's 3 a.m. You have 400 alerts. Every ball on the board is one alert of the night"></a>
+</td>
+<td valign="top">
+<b><a href="https://abdul4rehman215.github.io/3am/">It's 3 a.m. You have 400 alerts.</a></b>
+<br>Find the break-in, link the cases, then decide if you'd block the address.
+<br><br>I'm the architect of the AI-assisted SOC platform behind it: Wazuh, n8n, TheHive, Cortex, MISP and a local AI model. Fictional fund, practice alerts, simulated blocking.
+<br><br>🎓 <b>Want to understand it from the inside?</b> In my 100-lab course at Bayt Al Hikmah, every module is a <a href="https://baytalhikmah2026.github.io/ai-soc-automation-labs/cheatsheets/index.html">3D room you learn by exploring</a>. Lab 1 is free.
+<br><br><b><a href="https://abdul4rehman215.github.io/3am/">▶ Play it</a></b> · <b><a href="https://github.com/abdul4rehman215/ai-soc-automation-platform">Read the case study</a></b> · <b><a href="https://www.udemy.com/course/ai-powered-soc-automation-wazuh-n8n-thehive-misp-/">Join the course</a></b>
+</td>
+</tr>
+</table>
+
+## 🚀 Then these three
 
 <table>
 <tr>
@@ -54,6 +71,7 @@ I'm also endlessly curious about AI, and part-time co-founder and CTO at Bayt Al
 |---|---|
 | **30+ SOC and SOAR projects**, six of them capstones | [SOC-SOAR-ECOSYSTEM-AWS](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS) |
 | **700+ course labs** in security, Linux, cloud, Python and data | [Labs index](https://github.com/abdul4rehman215/security-labs-index) |
+| **AI-assisted SOC platform**, where programs prepare and people decide | [Case study](https://github.com/abdul4rehman215/ai-soc-automation-platform), [playable night](https://abdul4rehman215.github.io/3am/) |
 | **DNSentinel**, a four-person DNS attack and defence lab on AWS and Splunk | [DNSentinel-Lab](https://github.com/DNSentinel-Lab) |
 | **Automation and AI tools** for real workflows | [Secure n8n on AWS](https://github.com/abdul4rehman215/secure-self-hosted-n8n-on-aws), [BazaarSync](https://github.com/abdul4rehman215/Bazaarsync-Whatsapp-Workflow) |
 
