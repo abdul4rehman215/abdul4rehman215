@@ -147,6 +147,5 @@ Starting out in security and not sure which course is worth your money? Ask me. 
   <a href="https://twitter.com/abdul4rehman215"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://linktr.ee/abdul4rehman215"><img src="https://img.shields.io/badge/Linktree-42E661?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"></a>
   <a href="https://www.upwork.com/freelancers/~013c81f100fc1492ec"><img src="https://img.shields.io/badge/Upwork-37A000?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
-  <a href="https://fiverr.com/users/abdul4rehman215"><img src="https://img.shields.io/badge/Fiverr-00B22D?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
   <a href="https://www.buymeacoffee.com/abdul4rehman215"><img src="./resources/bmc-button.png" alt="Buy me a coffee" height="28"></a>
 </p>
