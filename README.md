@@ -133,9 +133,9 @@ I speak English (professional working), Urdu and Hindi (native or bilingual), an
 
 My verified badges are on [Credly](https://www.credly.com/users/abdul4rehman215), and the rest are on [LinkedIn](https://linkedin.com/in/abdul4rehman215).
 
-## 🎯 Away from the keyboard
+## 🎯 Outside work
 
-🏀 Basketball · 🏋️ Gym · 🏊 Swimming · 🐎 Horse riding · 🚗 GTA V · ⚽ FIFA
+🏀 Basketball · 🏋️ Gym · 🏊 Swimming · 🐎 Horse riding · 🤖 Trying wild ideas with Claude
 
 ## 📧 Reach out
 
