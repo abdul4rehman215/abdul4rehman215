@@ -10,6 +10,7 @@
   <a href="https://linkedin.com/in/abdul4rehman215"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:abdul4rehman215@gmail.com"><img src="https://img.shields.io/badge/Email-EE0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.credly.com/users/abdul4rehman215"><img src="https://img.shields.io/badge/Credly-Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly badges"></a>
+  <a href="https://linktr.ee/abdul4rehman215"><img src="https://img.shields.io/badge/Linktree-42E661?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"></a>
 </p>
 
 <a href="https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/19-capstone-soc-soar-malware-incident-response">
