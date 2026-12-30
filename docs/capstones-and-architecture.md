@@ -25,7 +25,7 @@ The six numbered capstones are in [SOC-SOAR-ECOSYSTEM-AWS](https://github.com/ab
 - **Result:** in the final test, 400 alerts became 9 cases. All 12 lines of the break-in were found, with 3 false positives. Nothing was blocked without a second person's approval.
 - **Good to know:** the pension fund is fictional, the alerts are practice alerts, and blocking is simulated.
 
-**[▶ Play the night](https://abdul4rehman215.github.io/3am/)** · **[Read the case study](https://github.com/abdul4rehman215/ai-soc-automation-platform)**
+**[▶ Play the night](https://abdul4rehman215.tech/3am/)** · **[Read the case study](https://github.com/abdul4rehman215/ai-soc-automation-platform)**
 
 ## 1. Malware case, alert to closure
 

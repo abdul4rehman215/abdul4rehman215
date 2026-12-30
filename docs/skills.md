@@ -203,7 +203,7 @@ Open a group to see what I used each tool for, and where.
 - **SOC and detection:** rules that catch the attack without flooding the analyst, and a shorter way from a leaked AWS key to a closed case.
 - **AI automation:** n8n and Python workflows that take over the repeated work, in a SOC or in a small business.
 - **AI agents:** agents that use real tools but ask a person before a risky step, and ways to watch what they do.
-- **Building a company:** I'm part-time co-founder and CTO at Bayt Al Hikmah, where I design hands-on courses in security and AI. I'm also the creator of [TextToTest](https://abdul4rehman215.github.io/texttotest/), which turns a book into a quiz app.
+- **Building a company:** I'm part-time co-founder and CTO at Bayt Al Hikmah, where I design hands-on courses in security and AI. I'm also the creator of [TextToTest](https://abdul4rehman215.tech/texttotest/), which turns a book into a quiz app.
 
 I don't want to automate everything. Programs can collect, sort and draft. A person should still be able to see why, and make the decision.
 

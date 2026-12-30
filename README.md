@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://abdul4rehman215.tech/"><img src="https://img.shields.io/badge/Website-0A6E9C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://linkedin.com/in/abdul4rehman215"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:abdul4rehman215@gmail.com"><img src="https://img.shields.io/badge/Email-EE0000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.credly.com/users/abdul4rehman215"><img src="https://img.shields.io/badge/Credly-Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly badges"></a>
@@ -23,14 +24,14 @@
 <table>
 <tr>
 <td width="45%" valign="top">
-<a href="https://abdul4rehman215.github.io/3am/"><img src="./assets/3am.png" alt="Start of the 3 a.m. page: It's 3 a.m. You have 400 alerts. Every ball on the board is one alert of the night"></a>
+<a href="https://abdul4rehman215.tech/3am/"><img src="./assets/3am.png" alt="Start of the 3 a.m. page: It's 3 a.m. You have 400 alerts. Every ball on the board is one alert of the night"></a>
 </td>
 <td valign="top">
-<b><a href="https://abdul4rehman215.github.io/3am/">It's 3 a.m. You have 400 alerts.</a></b>
+<b><a href="https://abdul4rehman215.tech/3am/">It's 3 a.m. You have 400 alerts.</a></b>
 <br>Find the break-in, link the cases, then decide if you'd block the address.
 <br><br>I'm the architect of the AI-assisted SOC platform behind it: Wazuh, n8n, TheHive, Cortex, MISP and a local AI model. Fictional fund, practice alerts, simulated blocking.
 <br><br>🎓 <b>Want to understand it from the inside?</b> In my 100-lab course at Bayt Al Hikmah, every module is a <a href="https://baytalhikmah2026.github.io/ai-soc-automation-labs/cheatsheets/index.html">3D room you learn by exploring</a>. Lab 1 is free.
-<br><br><b><a href="https://abdul4rehman215.github.io/3am/">▶ Play it</a></b> · <b><a href="https://github.com/abdul4rehman215/ai-soc-automation-platform">Read the case study</a></b> · <b><a href="https://www.udemy.com/course/ai-powered-soc-automation-wazuh-n8n-thehive-misp-/">Join the course</a></b>
+<br><br><b><a href="https://abdul4rehman215.tech/3am/">▶ Play it</a></b> · <b><a href="https://github.com/abdul4rehman215/ai-soc-automation-platform">Read the case study</a></b> · <b><a href="https://www.udemy.com/course/ai-powered-soc-automation-wazuh-n8n-thehive-misp-/">Join the course</a></b>
 </td>
 </tr>
 </table>
@@ -71,7 +72,7 @@ I'm also endlessly curious about AI, and part-time co-founder and CTO at Bayt Al
 |---|---|
 | **30+ SOC and SOAR projects**, six of them capstones | [SOC-SOAR-ECOSYSTEM-AWS](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS) |
 | **700+ course labs** in security, Linux, cloud, Python and data | [Labs index](https://github.com/abdul4rehman215/security-labs-index) |
-| **AI-assisted SOC platform**, where programs prepare and people decide | [Case study](https://github.com/abdul4rehman215/ai-soc-automation-platform), [playable night](https://abdul4rehman215.github.io/3am/) |
+| **AI-assisted SOC platform**, where programs prepare and people decide | [Case study](https://github.com/abdul4rehman215/ai-soc-automation-platform), [playable night](https://abdul4rehman215.tech/3am/) |
 | **DNSentinel**, a four-person DNS attack and defence lab on AWS and Splunk | [DNSentinel-Lab](https://github.com/DNSentinel-Lab) |
 | **Automation and AI tools** for real workflows | [Secure n8n on AWS](https://github.com/abdul4rehman215/secure-self-hosted-n8n-on-aws), [BazaarSync](https://github.com/abdul4rehman215/Bazaarsync-Whatsapp-Workflow) |
 
@@ -87,7 +88,7 @@ I'm also endlessly curious about AI, and part-time co-founder and CTO at Bayt Al
 | 🧱 Web security | [NGINX with ModSecurity](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/11-nginx-wazuh-modsecurity-waf) and [anomaly detection](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/04-behavior-based-http-anomaly-detection) | SQL injection and XSS blocked, unusual 404 spikes flagged |
 | ⚙️ Automation | [Secure self-hosted n8n](https://github.com/abdul4rehman215/secure-self-hosted-n8n-on-aws) | n8n on AWS behind Nginx, ModSecurity and trusted HTTPS |
 | 💬 AI for business | [BazaarSync](https://github.com/abdul4rehman215/Bazaarsync-Whatsapp-Workflow) | A shopkeeper's WhatsApp message becomes a sales record |
-| 📚 AI product | [TextToTest](https://abdul4rehman215.github.io/texttotest/) | A book goes in, a quiz app comes out, and every answer is checked first. Try 30 SOC questions |
+| 📚 AI product | [TextToTest](https://abdul4rehman215.tech/texttotest/) | A book goes in, a quiz app comes out, and every answer is checked first. Try 30 SOC questions |
 | 🤖 AI agents | [Agents that ask before they act](https://github.com/abdul4rehman215/Kaggle-AI-Agents-Vibe-Coding-Portfolio) | An expense agent with Google ADK that sends risky requests to a person. A prompt injection never reaches the model |
 | 💻 Offline AI | [Portable AI workstation](https://github.com/abdul4rehman215/portable-offline-ai-workstation) | A private language model running from a removable drive |
 
@@ -131,7 +132,7 @@ How far I have taken each skill, with the project behind it, and what I used eac
 
 I speak English (professional working), Urdu and Hindi (native or bilingual), and elementary Arabic.
 
-My verified badges are on [Credly](https://www.credly.com/users/abdul4rehman215), and the rest are on [LinkedIn](https://linkedin.com/in/abdul4rehman215).
+Every certificate and course is [on my website](https://abdul4rehman215.tech/cv/#pearls). My verified badges are on [Credly](https://www.credly.com/users/abdul4rehman215), and the rest are on [LinkedIn](https://linkedin.com/in/abdul4rehman215).
 
 ## 🎯 Outside work
 
@@ -139,13 +140,12 @@ My verified badges are on [Credly](https://www.credly.com/users/abdul4rehman215)
 
 ## 📧 Reach out
 
-Hiring for a SOC, detection engineering, SIEM or security automation role? [Message me on LinkedIn](https://linkedin.com/in/abdul4rehman215) or [send an email](mailto:abdul4rehman215@gmail.com).
+Hiring for a SOC, detection engineering, SIEM or security automation role? My CV is [on my website](https://abdul4rehman215.tech/cv/). [Message me on LinkedIn](https://linkedin.com/in/abdul4rehman215) or [send an email](mailto:abdul4rehman215@gmail.com).
 
 Starting out in security and not sure which course is worth your money? Ask me. I'll give you a straight answer.
 
 <p align="center">
   <a href="https://twitter.com/abdul4rehman215"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-  <a href="https://linktr.ee/abdul4rehman215"><img src="https://img.shields.io/badge/Linktree-42E661?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree"></a>
   <a href="https://www.upwork.com/freelancers/~013c81f100fc1492ec"><img src="https://img.shields.io/badge/Upwork-37A000?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
   <a href="https://www.buymeacoffee.com/abdul4rehman215"><img src="./resources/bmc-button.png" alt="Buy me a coffee" height="28"></a>
 </p>
