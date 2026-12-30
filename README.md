@@ -91,7 +91,7 @@ I'm also endlessly curious about AI, and part-time co-founder and CTO at Bayt Al
 | 🤖 AI agents | [Agents that ask before they act](https://github.com/abdul4rehman215/Kaggle-AI-Agents-Vibe-Coding-Portfolio) | An expense agent with Google ADK that sends risky requests to a person. A prompt injection never reaches the model |
 | 💻 Offline AI | [Portable AI workstation](https://github.com/abdul4rehman215/portable-offline-ai-workstation) | A private language model running from a removable drive |
 
-The six capstones and their diagrams are on the [capstones and architecture page](./docs/capstones-and-architecture.md).
+How the SOC platform and the six capstones work, with diagrams and test results: [capstones and architecture](./docs/capstones-and-architecture.md).
 
 ## 📊 Skill matrix
 
@@ -115,7 +115,7 @@ The six capstones and their diagrams are on the [capstones and architecture page
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-The [full skills page](./docs/skills.md) has the 14-row matrix, every tool badge and the complete toolset.
+How far I have taken each skill, with the project behind it, and what I used each tool for: [skills and tools](./docs/skills.md).
 
 ## 🏅 Certifications and training
 

@@ -1,371 +1,104 @@
-[Back to my profile](https://github.com/abdul4rehman215)
+[← Back to my profile](https://github.com/abdul4rehman215) · [Skills and tools →](./skills.md)
 
 # Capstones and architecture
 
-The six capstones from [SOC-SOAR-ECOSYSTEM-AWS](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS), with the diagrams for the malware investigation.
+My profile shows these projects in one line each. Here is how they work: the problem, what I did, what happened, and what is still missing.
 
-<h2>🚀 Featured Capstone Projects</h2>
+| | Project | Open it if you want to see |
+|---|---|---|
+| ⭐ | [AI-assisted SOC platform](#-ai-assisted-soc-platform) | 400 alerts become 9 cases, and people decide |
+| 1 | [Malware case, alert to closure](#1-malware-case-alert-to-closure) | How I investigate |
+| 2 | [AI-assisted alert triage](#2-ai-assisted-alert-triage) | A small automation that saves time |
+| 3 | [AWS identity automation](#3-aws-identity-automation) | A leaked key, contained and closed |
+| 4 | [Secure AWS network](#4-secure-aws-network) | Infrastructure as code |
+| 5 | [Detection-as-code for AI apps](#5-detection-as-code-for-ai-apps) | Rules tested before they go live |
+| 6 | [Detection-as-code, version 2](#6-detection-as-code-version-2) | Watching AI agents, tools and memory |
 
-<table>
-  <tr>
-    <th width="50%">🛡️ SOC + SOAR Malware Incident Response</th>
-    <th width="50%">🤖 AI-Driven SOC Alert Triage Automation</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>🔎 Alert → Investigation → Case → Threat Intel</strong>
-      <ul>
-        <li>Built a complete SOC/SOAR malware investigation workflow on AWS</li>
-        <li>Used Windows endpoint telemetry, Sysmon, Wazuh, TheHive, Cortex, and MISP</li>
-        <li>Practiced triage, validation, enrichment, ATT&amp;CK mapping, case handling, and IOC sharing</li>
-        <li>Documented the full incident lifecycle in an interview-ready portfolio format</li>
-      </ul>
-      <p align="left">
-        <a href="https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/19-capstone-soc-soar-malware-incident-response">
-          <img src="https://img.shields.io/badge/GitHub-SOC%20%2B%20SOAR%20Capstone-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub SOC SOAR Capstone" />
-        </a>
-      </p>
-    </td>
-    <td valign="top">
-      <strong>⚙️ Wazuh → n8n → Gemini → Analyst Report</strong>
-      <ul>
-        <li>Forwarded Wazuh alerts into n8n for AI-assisted triage</li>
-        <li>Normalized alert context and generated analyst-ready summaries using Gemini</li>
-        <li>Focused on reducing manual triage effort and improving decision support</li>
-        <li>Practiced prompt/context design for SOC workflow acceleration</li>
-      </ul>
-      <p align="left">
-        <a href="https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/20-ai-driven-soc-alert-triage-automation">
-          <img src="https://img.shields.io/badge/GitHub-AI%20SOC%20Triage-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub AI SOC Triage" />
-        </a>
-      </p>
-    </td>
-  </tr>
+The six numbered capstones are in [SOC-SOAR-ECOSYSTEM-AWS](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS). They are lab projects, not work for a client.
 
-  <tr>
-    <th width="50%">☁️ AWS IAM Identity Security Automation</th>
-    <th width="50%">🏰 Secure AWS Infrastructure MVP</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>🔐 Identity Finding → Enrichment → Containment → Closure</strong>
-      <ul>
-        <li>Designed a four-flow AWS IAM security automation prototype</li>
-        <li>Connected identity triage, IAM enrichment, access-key containment, TheHive alert/case handling, and closure sync</li>
-        <li>Used n8n, AWS GuardDuty/Security Hub/IAM/CloudTrail concepts, Slack, DataTable, and TheHive 5</li>
-        <li>Demonstrated SOC lifecycle thinking for cloud identity incidents and IAM hygiene monitoring</li>
-      </ul>
-      <p align="left">
-        <a href="https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/24-aws-iam-identity-security-automation-capstone">
-          <img src="https://img.shields.io/badge/GitHub-AWS%20IAM%20Capstone-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub AWS IAM Capstone" />
-        </a>
-      </p>
-    </td>
-    <td valign="top">
-      <strong>🧱 Build → Govern → Assess → Remediate → Monitor</strong>
-      <ul>
-        <li>Built a secure-by-design AWS infrastructure MVP using a layered defense model</li>
-        <li>Implemented public/private subnet separation, bastion access, IAM guardrails, encrypted logging, and monitoring controls</li>
-        <li>Used Terraform, Python automation, Checkov, CloudTrail, VPC Flow Logs, AWS Config, GuardDuty, EventBridge, and SNS</li>
-        <li>Focused on secure cloud architecture, validation, remediation, and continuous visibility</li>
-      </ul>
-      <p align="left">
-        <a href="https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/25-aws-secure-infrastructure-mvp">
-          <img src="https://img.shields.io/badge/GitHub-Secure%20AWS%20MVP-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Secure AWS MVP" />
-        </a>
-      </p>
-    </td>
-  </tr>
+## ⭐ AI-assisted SOC platform
 
-  <tr>
-    <th width="50%">🧬 GenAI Detection-as-Code CI/CD for Wazuh</th>
-    <th width="50%">🧠 GenAI Detection-as-Code V2, MCP, RAG & Agentic AI</th>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>🚦 Detection Code → CI Gate → Wazuh Deploy → Runtime Triage</strong>
-      <ul>
-        <li>Built a GenAI security detection-as-code prototype for Wazuh</li>
-        <li>Validated Wazuh XML, Sigma, metadata, mappings, and replay logic through GitHub PR workflows</li>
-        <li>Created controlled deployment gates, runtime GenAI alert triage, Slack notifications, TheHive alerts/cases, and audit tables</li>
-        <li>Mapped prompt-injection and output-handling detections to OWASP LLM and MITRE ATLAS-style context</li>
-      </ul>
-      <p align="left">
-        <a href="https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/26-genai-detection-as-code-cicd-wazuh-n8n-thehive">
-          <img src="https://img.shields.io/badge/GitHub-GenAI%20DaC%20CI%2FCD-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub GenAI DaC CI/CD" />
-        </a>
-      </p>
-    </td>
-    <td valign="top">
-      <strong>🧩 MCP Tool Risk → RAG/Memory Risk → Agentic Runtime Risk</strong>
-      <ul>
-        <li>Extended the GenAI detection-as-code model into MCP, RAG/memory, and agentic AI security workflows</li>
-        <li>Built Flow A2/B2/C2 style validation, deployment, and runtime triage logic using GitHub, Wazuh, n8n, Slack, TheHive, and DataTables</li>
-        <li>Added MCP policy monitoring, red-team replay regression, false-positive analytics, and SOC posture metrics</li>
-        <li>Documented prototype boundaries honestly while showing practical AI-security engineering depth</li>
-      </ul>
-      <p align="left">
-        <a href="https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/27-genai-detection-as-code-v2-mcp-rag-agentic-wazuh-n8n-thehive">
-          <img src="https://img.shields.io/badge/GitHub-GenAI%20DaC%20V2-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub GenAI DaC V2" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+![Wazuh raises the alert, n8n checks it and removes repeats, TheHive holds the case, Cortex and MISP add what is known, a local AI model drafts a note, the analyst decides, a second person approves the block](https://raw.githubusercontent.com/abdul4rehman215/ai-soc-automation-platform/main/assets/architecture.png)
 
-## 🏗️ Capstone Architecture & Workflow
+- **Problem:** a night shift gets hundreds of alerts, and the few that matter look like all the others.
+- **My part:** I'm the architect of the platform, and I created the 100-lab course around it at Bayt Al Hikmah. Programs sort the alerts, a local AI model drafts a note, and a person decides.
+- **Result:** in the final test, 400 alerts became 9 cases. All 12 lines of the break-in were found, with 3 false positives. Nothing was blocked without a second person's approval.
+- **Good to know:** the pension fund is fictional, the alerts are practice alerts, and blocking is simulated.
 
-This section highlights the **original SOC / SOAR malware investigation architecture, analyst workflow, and threat-intelligence feedback loop** using **Wazuh, TheHive, Cortex, MISP, AWS, and Sysmon**. The featured capstone table above shows how the portfolio has expanded further into **AWS IAM automation, secure AWS infrastructure, GenAI detection-as-code, MCP/RAG security, and agentic AI-assisted security operations**.
+**[▶ Play the night](https://abdul4rehman215.github.io/3am/)** · **[Read the case study](https://github.com/abdul4rehman215/ai-soc-automation-platform)**
 
-### 🔍 End-to-End SOC Analyst Workflow
+## 1. Malware case, alert to closure
 
-<p align="center">
-  <img src="./workflow.webp" alt="SOC Analyst End-to-End Workflow" width="100%" />
-</p>
+![A simulated malware attack on a Windows computer, from Sysmon and Wazuh to triage, the decision, the case in TheHive, enrichment, response, sharing in MISP and the final report](./workflow.webp)
+
+- **Problem:** an alert alone doesn't tell you what happened on the computer.
+- **What I did:** simulated the attack on a Windows server in AWS, then worked it as an analyst: checked the Sysmon events in Wazuh, opened a case in TheHive and looked up the indicators with Cortex.
+- **Result:** closed as a true positive, with three ATT&CK techniques: PowerShell (T1059.001), file transfer (T1105) and registry change (T1112). The checked indicators went to MISP.
 
 <details>
-<summary><b>🧩 View SOC / SOAR Architecture Pipeline Diagram</b></summary>
-
+<summary><b>See the closed case in TheHive</b></summary>
 <br>
 
-<p align="center">
-  <img src="./architecture.webp" alt="SOC SOAR Architecture Workflow" width="100%" />
-</p>
+![TheHive close case window: status true positive, with a summary listing T1059.001, T1105 and T1112](https://raw.githubusercontent.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/main/docs/images/thehive-case-closed.png)
 
 </details>
 
-<details>
-<summary><b>📐 View Mermaid Workflow Diagram</b></summary>
+**[Open the project](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/19-capstone-soc-soar-malware-incident-response)**
 
-<br>
+## 2. AI-assisted alert triage
 
-```mermaid
-%%{init: {
-  "theme": "base",
-  "themeVariables": {
-    "background": "#030712",
-    "fontSize": "28px",
-    "primaryTextColor": "#ffffff",
-    "lineColor": "#f8fafc"
-  },
-  "flowchart": {
-    "nodeSpacing": 46,
-    "rankSpacing": 56,
-    "curve": "basis"
-  }
-}}%%
+![n8n workflow: a Wazuh alert arrives, is cleaned up, goes to Gemini, becomes a report and is sent by email](https://raw.githubusercontent.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/main/docs/images/n8n-triage-workflow.png)
 
-flowchart LR
+- **Problem:** the first look at an alert is the same work every time, and it takes 15 to 20 minutes.
+- **What I did:** sent Wazuh alerts of level 7 and higher to n8n, where Gemini writes a short report: what happened, how risky it is, how likely a false alarm is, and what to check next.
+- **Result:** the first look now takes seconds. The analyst still makes the call.
 
-    %% =====================================================
-    %% 1 · ENDPOINT + SIEM
-    %% =====================================================
-    subgraph DETECT[" "]
-        direction TB
+**[Open the project](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/20-ai-driven-soc-alert-triage-automation)**
 
-        H1["🛡️ 1 · ENDPOINT + SIEM"]
+## 3. AWS identity automation
 
-        SIM["🧨 Controlled Attack<br/>Simulation"]
+![Four n8n workflows: triage and enrich, contain, scheduled hygiene checks, and closing the loop](https://raw.githubusercontent.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/main/24-aws-iam-identity-security-automation-capstone/resources/aws-iam-identity-security-capstone-architecture.png)
 
-        END["🪟 Endpoint Telemetry<br/>Sysmon + Wazuh Agent"]
+- **Problem:** when an AWS key leaks, the facts are spread over five or six screens.
+- **What I did:** designed four n8n workflows. One adds the context, one contains, one looks for weak accounts on a schedule, and one brings the closed case back into the records.
+- **Result:** in testing, a person started the containment, the exposed key was switched off, and the alert became a case in TheHive. The scheduled check looks for missing MFA and unused keys.
+- **Still missing:** it's a prototype. The containment step needs the first workflow to have opened the alert.
 
-        WAZ["🛡️ Wazuh Manager<br/>Rules + Correlation<br/>Alerts"]
+**[Open the project](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/24-aws-iam-identity-security-automation-capstone)**
 
-        IDX["🗄️ Wazuh Indexer<br/>OpenSearch"]
+## 4. Secure AWS network
 
-        DASH["📊 Wazuh Dashboard<br/>Hunting + Evidence"]
+![One guarded way in through a bastion host, a private application server behind it, and logging around both](https://raw.githubusercontent.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/main/25-aws-secure-infrastructure-mvp/diagrams/architecture_diagram.png)
 
-        H1 ==> SIM ==> END ==> WAZ ==> IDX ==> DASH
-    end
+- **Problem:** many practice setups put the server straight on the internet.
+- **What I did:** wrote the Terraform for a network with one guarded entrance and a private server behind it, and scripts that scan the setup, fix common mistakes and turn on monitoring.
+- **What it covers:** least-privilege roles, encrypted disks and logs, Checkov scans, and GuardDuty alerts for serious findings.
+- **Good to know:** the outputs in the evidence folder are samples.
 
-    %% =====================================================
-    %% 2 · SOC + SOAR
-    %% =====================================================
-    subgraph SOAR[" "]
-        direction TB
+**[Open the project](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/25-aws-secure-infrastructure-mvp)**
 
-        H2["🐝 2 · SOC + SOAR"]
+## 5. Detection-as-code for AI apps
 
-        SOC["👨‍💻 SOC Analyst<br/>Triage + Investigation<br/>Extract IOCs"]
+![A rule change is checked in a pull request, approved by a person, deployed to Wazuh with a backup, and then watches the AI app](https://raw.githubusercontent.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/main/26-genai-detection-as-code-cicd-wazuh-n8n-thehive/resources/genai-wazuh-capstone-architecture.png)
 
-        GATE{"✅ TRUE POSITIVE<br/>Confirmed?"}
+- **Problem:** a SOC watches servers and networks. Attacks on an AI app often leave no alert there.
+- **What I did:** made a demo AI app write its security events to a log, and wrote Wazuh rules for them. Every rule change goes through a pull request, tests and an approval.
+- **Result:** Wazuh caught all three kinds of test attack: direct prompt injection, hidden prompt injection and unsafe output. A deployment without approval was stopped.
 
-        HIVE["🗂️ TheHive 5<br/>Alert → Case → Tasks<br/>Timeline"]
+**[Open the project](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/26-genai-detection-as-code-cicd-wazuh-n8n-thehive)**
 
-        OBS["🧬 Observables<br/>Hash · Domain · IP<br/>URL · File · Registry"]
+## 6. Detection-as-code, version 2
 
-        CORT["⚙️ Cortex<br/>Analyzers + Responders"]
+![Version 2 adds labs for risky tool calls, poisoned memory and agents that step outside their policy, plus replay tests and a dashboard](https://raw.githubusercontent.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/main/27-genai-detection-as-code-v2-mcp-rag-agentic-wazuh-n8n-thehive/resources/genai-detection-v2-master-architecture.png)
 
-        ENR["🔎 Enrichment<br/>VT · OTX · MISP"]
+- **Problem:** newer AI systems use tools, read documents and remember things. Each of those can be attacked.
+- **What I did:** added detections for risky tool calls (MCP), poisoned documents and memory (RAG), and agents that step outside their policy. Known attacks are replayed to see if a rule still works.
+- **Result:** a good change passed all 13 checks. A broken one failed and was stopped before it touched Wazuh. All three kinds of alert reached Slack and TheHive.
+- **What went wrong:** the memory alert first landed in the wrong table. I fixed the routing and ran it again.
+- **Still missing:** more rules, and a trial on more than one server.
 
-        MITRE["🧭 MITRE ATT&CK<br/>Evidence → TTP Mapping"]
+**[Open the project](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS/tree/main/27-genai-detection-as-code-v2-mcp-rag-agentic-wazuh-n8n-thehive)**
 
-        H2 ==> SOC ==> GATE ==> HIVE ==> OBS ==> CORT ==> ENR ==> MITRE
-    end
+---
 
-    %% =====================================================
-    %% 3 · INCIDENT RESPONSE
-    %% =====================================================
-    subgraph RESPONSE[" "]
-        direction TB
-
-        H3["🚨 3 · INCIDENT RESPONSE"]
-
-        IR["🛠️ IR Lifecycle<br/>Identify · Analyze · Contain"]
-
-        ACT["🪟 Endpoint Actions<br/>Kill Process · Block C2<br/>Remove Persistence"]
-
-        REC["♻️ Eradicate + Recover<br/>Validate Recovery"]
-
-        EVID["📦 Preserve Evidence<br/>EVTX + Investigation Artifacts"]
-
-        CLOSE["🧾 Case Closure<br/>Report · Timeline<br/>Metrics · Lessons"]
-
-        OUT["🏁 VALIDATED OUTCOME<br/>SOC + SOAR + IR<br/>Complete"]
-
-        H3 ==> IR ==> ACT ==> REC ==> EVID ==> CLOSE ==> OUT
-    end
-
-    %% =====================================================
-    %% 4 · THREAT INTELLIGENCE
-    %% =====================================================
-    subgraph INTEL[" "]
-        direction TB
-
-        H4["🧠 4 · THREAT INTELLIGENCE"]
-
-        MISP["📌 MISP Event<br/>Validated IOCs<br/>Tags + Context"]
-
-        SHARE["🔁 Share + Reuse<br/>Correlation + Community"]
-
-        IMP["♻️ Detection Improvement<br/>Strengthen Monitoring"]
-
-        FAST["⚡ Faster Future Triage<br/>IOC Correlation"]
-
-        LOOP["🔄 CONTINUOUS FEEDBACK<br/>Improve Future Detections"]
-
-        H4 ==> MISP ==> SHARE ==> IMP ==> FAST ==> LOOP
-    end
-
-    %% =====================================================
-    %% KEEP ALL 4 COLUMNS PARALLEL
-    %% =====================================================
-    DETECT ==> SOAR
-    SOAR ==> RESPONSE
-    RESPONSE ==> INTEL
-
-    %% =====================================================
-    %% PREMIUM GLOSSY HEADERS
-    %% =====================================================
-    classDef detectHeader fill:#0c4a6e,stroke:#67e8f9,stroke-width:6px,color:#ffffff,font-size:32px;
-    classDef soarHeader fill:#4c1d95,stroke:#d8b4fe,stroke-width:6px,color:#ffffff,font-size:32px;
-    classDef responseHeader fill:#7f1d1d,stroke:#fda4af,stroke-width:6px,color:#ffffff,font-size:32px;
-    classDef intelHeader fill:#14532d,stroke:#86efac,stroke-width:6px,color:#ffffff,font-size:32px;
-
-    class H1 detectHeader;
-    class H2 soarHeader;
-    class H3 responseHeader;
-    class H4 intelHeader;
-
-    %% =====================================================
-    %% ENDPOINT + SIEM COLORS
-    %% =====================================================
-    classDef attack fill:#881337,stroke:#fb7185,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef endpoint fill:#172554,stroke:#60a5fa,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef wazuh fill:#075985,stroke:#22d3ee,stroke-width:6px,color:#ffffff,font-size:29px;
-
-    classDef indexer fill:#312e81,stroke:#818cf8,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef dashboard fill:#155e75,stroke:#67e8f9,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    class SIM attack;
-    class END endpoint;
-    class WAZ wazuh;
-    class IDX indexer;
-    class DASH dashboard;
-
-    %% =====================================================
-    %% SOC + SOAR COLORS
-    %% =====================================================
-    classDef analyst fill:#0369a1,stroke:#7dd3fc,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef decision fill:#166534,stroke:#86efac,stroke-width:6px,color:#ffffff,font-size:28px;
-
-    classDef hive fill:#854d0e,stroke:#fde047,stroke-width:6px,color:#ffffff,font-size:29px;
-
-    classDef observable fill:#4338ca,stroke:#a5b4fc,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef cortex fill:#7e22ce,stroke:#f0abfc,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef enrich fill:#581c87,stroke:#e879f9,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef mitre fill:#9a3412,stroke:#fdba74,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    class SOC analyst;
-    class GATE decision;
-    class HIVE hive;
-    class OBS observable;
-    class CORT cortex;
-    class ENR enrich;
-    class MITRE mitre;
-
-    %% =====================================================
-    %% INCIDENT RESPONSE COLORS
-    %% =====================================================
-    classDef ir fill:#991b1b,stroke:#fb7185,stroke-width:6px,color:#ffffff,font-size:29px;
-
-    classDef action fill:#c2410c,stroke:#fdba74,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef recovery fill:#0f766e,stroke:#5eead4,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef evidence fill:#115e59,stroke:#2dd4bf,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef closure fill:#166534,stroke:#4ade80,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef outcome fill:#065f46,stroke:#86efac,stroke-width:6px,color:#ffffff,font-size:29px;
-
-    class IR ir;
-    class ACT action;
-    class REC recovery;
-    class EVID evidence;
-    class CLOSE closure;
-    class OUT outcome;
-
-    %% =====================================================
-    %% THREAT INTELLIGENCE COLORS
-    %% =====================================================
-    classDef misp fill:#7e22ce,stroke:#f0abfc,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef sharing fill:#0369a1,stroke:#7dd3fc,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef improve fill:#15803d,stroke:#86efac,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef future fill:#0f766e,stroke:#5eead4,stroke-width:5px,color:#ffffff,font-size:28px;
-
-    classDef feedback fill:#713f12,stroke:#fde047,stroke-width:6px,color:#ffffff,font-size:28px;
-
-    class MISP misp;
-    class SHARE sharing;
-    class IMP improve;
-    class FAST future;
-    class LOOP feedback;
-
-    %% =====================================================
-    %% PREMIUM GLOSSY PARALLEL PANELS
-    %% =====================================================
-    style DETECT fill:#06131d,stroke:#22d3ee,stroke-width:4px
-
-    style SOAR fill:#140b24,stroke:#c084fc,stroke-width:4px
-
-    style RESPONSE fill:#18090d,stroke:#fb7185,stroke-width:4px
-
-    style INTEL fill:#07140d,stroke:#4ade80,stroke-width:4px
-
-    %% =====================================================
-    %% THICK BRIGHT CONNECTORS
-    %% =====================================================
-    linkStyle default stroke:#f8fafc,stroke-width:5px;
-```
-</details>
+Want to ask about a design choice? [Message me on LinkedIn](https://linkedin.com/in/abdul4rehman215).
