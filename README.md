@@ -25,7 +25,7 @@
 <table>
 <tr>
 <td width="45%" valign="top">
-<a href="https://abdul4rehman215.tech/3am/"><img src="./assets/3am.png" alt="Start of the 3 a.m. page: It's 3 a.m. You have 400 alerts. Every ball on the board is one alert of the night"></a>
+<a href="https://abdul4rehman215.tech/3am/"><img src="./assets/night-shift.png" alt="Can you find the break-in? A 3D board of one night, from 22:00 to 06:00, where every ball is one alert"></a>
 </td>
 <td valign="top">
 <b><a href="https://abdul4rehman215.tech/3am/">It's 3 a.m. You have 400 alerts.</a></b>
