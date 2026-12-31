@@ -71,7 +71,7 @@ I'm also endlessly curious about AI, and part-time co-founder and CTO at Bayt Al
 
 | 🔐 What | 📈 Where to look |
 |---|---|
-| **30+ SOC and SOAR projects**, six of them capstones | [SOC-SOAR-ECOSYSTEM-AWS](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS) |
+| **28 SOC and SOAR projects**, six of them capstones | [SOC-SOAR-ECOSYSTEM-AWS](https://github.com/abdul4rehman215/SOC-SOAR-ECOSYSTEM-AWS) |
 | **700+ course labs** in security, Linux, cloud, Python and data | [Labs index](https://github.com/abdul4rehman215/security-labs-index) |
 | **AI-assisted SOC platform**, where programs prepare and people decide | [Case study](https://github.com/abdul4rehman215/ai-soc-automation-platform), [playable night](https://abdul4rehman215.tech/3am/) |
 | **DNSentinel**, a four-person DNS attack and defence lab on AWS and Splunk | [DNSentinel-Lab](https://github.com/DNSentinel-Lab) |
